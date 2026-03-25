@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Adela Solorio portfolio website with pinned GitHub projects."
+    />
+    <title>Adela Solorio | Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="bg-glow"></div>
+
+    <header class="container header">
+      <a class="logo" href="#">AdeSolorio</a>
+      <nav>
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="container hero">
+        <p class="kicker">Computer Science Student</p>
+        <h1>Hi, I'm Adela Solorio 👋</h1>
+        <p>
+          I build useful, human-centered software. This portfolio automatically
+          showcases my pinned GitHub projects.
+        </p>
+        <div class="hero-actions">
+          <a class="btn primary" href="https://github.com/AdeSolorio" target="_blank" rel="noreferrer">GitHub Profile</a>
+          <a class="btn" href="http://www.linkedin.com/in/adelasolorio" target="_blank" rel="noreferrer">LinkedIn</a>
+        </div>
+      </section>
+
+      <section id="about" class="container section">
+        <h2>About me</h2>
+        <p>
+          I'm passionate about software development, learning new technologies,
+          and building projects that solve real problems. I enjoy mobile, web,
+          and AI-related development.
+        </p>
+      </section>
+
+      <section id="projects" class="container section">
+        <div class="section-title-row">
+          <h2>Pinned projects</h2>
+          <button id="refreshBtn" class="btn small" type="button">Refresh</button>
+        </div>
+        <p class="muted">Loaded from GitHub API using your pinned repositories.</p>
+
+        <div id="loading" class="status">Loading projects...</div>
+        <div id="error" class="status error hidden"></div>
+        <div id="projectsGrid" class="projects-grid"></div>
+      </section>
+    </main>
+
+    <footer id="contact" class="container footer">
+      <p>© <span id="year"></span> Adela Solorio</p>
+      <div>
+        <a href="mailto:adelasolorio@example.com">Email</a>
+        <a href="https://github.com/AdeSolorio" target="_blank" rel="noreferrer">GitHub</a>
+        <a href="http://www.linkedin.com/in/adelasolorio" target="_blank" rel="noreferrer">LinkedIn</a>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
